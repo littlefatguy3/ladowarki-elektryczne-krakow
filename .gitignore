@@ -1,0 +1,21 @@
+# pliki IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# pliki generowane przez projekt (odtwarzane komendą: python main.py baza)
+data/*.sqlite
+data/ladowarki.geojson
+
+# surowy eksport z overpass-turbo (odtwarzany: python main.py pobierz)
+data/export.geojson
+
+# systemowe
+.DS_Store
+Thumbs.db
