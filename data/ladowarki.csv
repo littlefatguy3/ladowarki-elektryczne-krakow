@@ -1,0 +1,166 @@
+id,nazwa,operator,dzielnica,lat,lon,liczba_punktow,moc_kw,zlacza,dostep_24h
+1,ZTP Kraków,ZTP Kraków,,50.000612,19.929571,6,22.0,Type2,0
+2,Stacja 2,nieznany,,49.998125,19.89684,2,0.0,,0
+3,Kaufland,Kaufland,,50.084691,19.935581,2,0.0,,0
+4,EV Ładowanie,nieznany,,50.028958,19.935694,2,0.0,,0
+5,Stacja 5,nieznany,,50.025332,19.958451,15,0.0,,0
+6,Stacja 6,nieznany,,50.025979,19.956269,36,0.0,,0
+7,Stacja 7,nieznany,,50.024856,19.958759,1,0.0,,0
+8,Stacja 8,nieznany,,50.025053,19.958576,1,0.0,,0
+9,GO+EAUTO,GO+EAuto,,50.094873,19.950931,8,0.0,,0
+10,greenway,GreenWay,,50.035311,19.819688,1,11.0,Type2,0
+11,Ekoenergetyka,Orlen,,50.088215,20.005446,2,0.0,,0
+12,2xAC,Copernic GO,,50.071827,19.895649,4,0.0,,0
+13,Gmina Miejska Kraków,Gmina Miejska Kraków,,50.04597,19.950633,2,45.0,Type2,1
+14,greenway,Semaco Real Estate,,50.069945,19.986846,2,60.0,CCS,0
+15,Orlen,Orlen,,50.06903,19.979409,2,50.0,Type2;CCS;CHAdeMO,1
+16,Stacja 16,nieznany,,50.070153,19.988048,2,0.0,,1
+17,Kaufland,Kaufland,,50.089605,20.006239,2,0.0,,0
+18,MPK Kraków,MPK Kraków,,50.012837,20.015825,1,0.0,,0
+19,MPK Kraków,MPK Kraków,,50.012719,20.015714,2,0.0,,0
+20,Stacja 20,nieznany,,50.01452,20.021644,2,0.0,,0
+21,MPK Kraków,MPK Kraków,,50.014822,19.970361,2,0.0,,0
+22,Stacja 22,nieznany,,50.030254,19.938396,2,0.0,,0
+23,Stacja 23,nieznany,,50.10166,19.928407,2,0.0,Type2;CCS,0
+24,ZTP Kraków,ZTP Kraków,,50.015571,20.023532,2,22.0,Type2,0
+25,Lidl,Lidl,,50.068054,19.847973,2,0.0,Type2;CCS,0
+26,Stacja 26,nieznany,,50.085284,20.0399,2,0.0,,0
+27,Polenergia,Polenergia,,50.101936,19.928433,1,149.0,Type2;CCS;CHAdeMO,0
+28,Lidl,Lidl,,50.103023,19.928861,2,0.0,Type2;CCS,0
+29,Stacja 29,nieznany,,50.045065,19.960497,1,0.0,,0
+30,Lidl,Lidl,,50.006192,19.905294,2,0.0,Type2;CCS,0
+31,Equay,Equay,,50.059514,20.012359,2,0.0,Type2,0
+32,Orlen,Orlen,,50.010312,20.010057,1,43.0,Type2;CCS;CHAdeMO,0
+33,GO+EAuto,GO+EAuto,,50.081551,20.047986,2,0.0,,0
+34,MPK Kraków,MPK Kraków,,50.004575,19.959535,4,0.0,,0
+35,MPK Kraków,MPK Kraków,,50.046169,19.933,2,0.0,,0
+36,Powerdot,Powerdot,,50.017148,19.986936,2,0.0,Type2;CCS;CHAdeMO,0
+37,Lidl,Lidl,,50.067715,19.976801,2,60.0,Type2;CCS,0
+38,Stacja 38,nieznany,,50.00845,19.998591,4,0.0,,0
+39,Stacja 39,Qwello Polska,,50.069971,19.966295,2,20.0,Type2;CCS,1
+40,Pevna Energy,Pevna Energy,,50.0124,19.887002,6,540.0,CCS,0
+41,Lidl,Lidl,,50.013852,19.964272,2,60.0,Type2;CCS,0
+42,Stacja 42,nieznany,,50.012922,19.948573,4,0.0,,0
+43,Biedronka,Biedronka,,50.019057,19.944962,2,120.0,CCS,0
+44,Stacja 44,nieznany,,50.065941,19.994886,2,0.0,,0
+45,Nissan,Nissan,,50.099117,19.890447,1,0.0,CHAdeMO,0
+46,ABB,ABB,,50.057656,19.94294,2,0.0,Type2;CCS;CHAdeMO,0
+47,E.ON,E.ON,,50.06598,19.917876,4,0.0,Type2,0
+48,Stacja 48,nieznany,,50.025359,19.992501,2,0.0,Type2,0
+49,Galeria Kazimierz,Galeria Kazimierz,,50.054274,19.954419,2,0.0,Type2,0
+50,MPK Kraków,MPK Kraków,,50.068695,19.949044,1,0.0,,0
+51,Stacja 51,nieznany,,50.069925,19.946465,8,0.0,,0
+52,GreenWay,GreenWay,,50.091607,19.896711,2,50.0,Type2;CCS;CHAdeMO,1
+53,GreenWay,GreenWay,,50.074275,19.998949,3,0.0,Type2;CCS;CHAdeMO,1
+54,GreenWay,GreenWay,,50.005384,19.948635,2,50.0,Type2;CCS;CHAdeMO,1
+55,GO+EAuto,GO+EAuto,,50.063598,20.007487,2,22.0,Type2;CCS;CHAdeMO,0
+56,Go+EAuto,GO+EAuto,,50.064667,20.000066,1,22.0,Type2;CCS;CHAdeMO,0
+57,Greenway,GreenWay,,50.06447,19.998958,1,50.0,Type2;CCS;CHAdeMO,0
+58,Urząd Miasta Krakowa,Urząd Miasta Krakowa,,50.058543,19.937312,2,0.0,,0
+59,Stacja 59,nieznany,,50.025896,19.959518,1,0.0,,0
+60,Ładowarka Pantografowa Komunikacji Miejskiej,MPK Kraków,,50.096325,19.930405,1,0.0,,0
+61,GO+EAuto,GO+EAuto,,50.071909,19.928468,2,0.0,Type2;CCS;CHAdeMO,0
+62,Stacja 62,nieznany,,50.094407,19.980492,4,0.0,Type2;CCS;CHAdeMO,1
+63,GreenWay,GreenWay,,50.073287,19.808572,2,85.0,Type2;CCS;CHAdeMO,0
+64,GreenWay,GreenWay,,50.077104,19.946111,2,0.0,,0
+65,GreenWay,GreenWay,,50.091163,19.922318,2,0.0,,0
+66,Tauron,Tauron,,50.089223,19.94666,2,22.0,Type2,0
+67,GO+EAuto,GO+EAuto,,50.047451,19.914154,2,0.0,,0
+68,GO+EAuto,GO+EAuto,,50.014187,19.931314,2,0.0,,0
+69,GO+EAuto,GO+EAuto,,50.070049,19.89709,2,0.0,,0
+70,GO+EAuto,GO+EAuto,,50.01595,19.891305,2,0.0,,0
+71,Elocity,Elocity,,50.078418,19.895086,2,0.0,,0
+72,Orlen,Orlen,,50.045894,19.977263,3,0.0,,0
+73,Orlen,Orlen,,50.071268,19.893444,2,0.0,,0
+74,Orlen,Orlen,,50.075094,19.910232,2,0.0,,0
+75,Revnet,Revnet,,50.01054,19.929866,2,0.0,,0
+76,GreenWay,GreenWay,,50.088744,19.893535,2,22.0,Type2,0
+77,NOXO ENERGY,NOXO ENERGY,,50.068105,20.151995,1,0.0,Type2,0
+78,ABB,ABB,,50.066652,19.920037,2,0.0,Type2;CCS;CHAdeMO,0
+79,Elocity,Elocity,,50.068633,19.904795,2,0.0,,0
+80,Stacja 80,nieznany,,50.085393,19.904791,1,0.0,,0
+81,Stacja 81,nieznany,,50.085447,19.904814,1,0.0,,0
+82,Stacja 82,nieznany,,50.0855,19.90484,1,0.0,,0
+83,Orlen,Orlen,,50.077194,19.947905,2,50.0,Type2;CCS;CHAdeMO,0
+84,Stacja 84,nieznany,,50.079789,19.920818,1,0.0,,0
+85,Stacja 85,nieznany,,50.079151,20.046884,1,0.0,,0
+86,Stacja 86,nieznany,,50.020936,20.010975,1,0.0,,0
+87,Ładowarka Pantografowa Komunikacji Miejskiej,MPK Kraków,,50.096188,19.930359,1,0.0,,0
+88,Stacja 88,nieznany,,50.016433,19.99026,2,0.0,,1
+89,Zakład Doskonalenia Zawodowego w Krakowie,Zakład Doskonalenia Zawodowego w Krakowie,,50.083725,19.929541,3,50.0,Type2;CCS;CHAdeMO,1
+90,Ładowarka Pantografowa,ZTP Kraków,,50.104197,19.962954,1,0.0,,0
+91,Ładowarka Pantografowa,ZTP Kraków,,50.104187,19.963247,1,0.0,,0
+92,Stacja 92,nieznany,,50.086174,19.991479,1,0.0,,0
+93,Stacja 93,nieznany,,50.03933,20.000349,2,0.0,,0
+94,Krakow Supercharger,Tesla,,50.027573,19.950967,16,250.0,CCS,1
+95,Stacja 95,nieznany,,50.027442,19.952541,1,0.0,,0
+96,Stacja 96,nieznany,,50.105989,20.009308,1,0.0,,0
+97,Excon,Excon,,50.010945,20.010167,2,0.0,,0
+98,Stacja 98,nieznany,,50.024818,19.955725,1,0.0,,0
+99,Stacja 99,nieznany,,50.024889,19.955694,1,0.0,,0
+100,Stacja 100,nieznany,,50.02496,19.955663,1,0.0,,0
+101,Stacja 101,nieznany,,50.025034,19.955629,1,0.0,,0
+102,Stacja 102,nieznany,,50.025109,19.955596,1,0.0,,0
+103,Stacja 103,nieznany,,50.025185,19.95556,1,0.0,,0
+104,Stacja 104,nieznany,,50.025257,19.955527,1,0.0,,0
+105,Stacja 105,nieznany,,50.025331,19.955492,1,0.0,,0
+106,Stacja 106,nieznany,,50.025407,19.95546,1,0.0,,0
+107,Stacja 107,nieznany,,50.025478,19.955423,1,0.0,,0
+108,Stacja 108,nieznany,,50.025406,19.955222,1,0.0,,0
+109,Stacja 109,nieznany,,50.025328,19.95525,1,0.0,,0
+110,Stacja 110,nieznany,,50.025263,19.955292,1,0.0,,0
+111,Stacja 111,nieznany,,50.025183,19.955322,1,0.0,,0
+112,Stacja 112,nieznany,,50.025113,19.955357,1,0.0,,0
+113,Stacja 113,nieznany,,50.025037,19.955389,1,0.0,,0
+114,Stacja 114,nieznany,,50.024961,19.955424,1,0.0,,0
+115,Stacja 115,nieznany,,50.024888,19.955456,1,0.0,,0
+116,Stacja 116,nieznany,,50.024813,19.955489,1,0.0,,0
+117,Stacja 117,nieznany,,50.025185,19.955081,1,0.0,,0
+118,Stacja 118,nieznany,,50.025111,19.955117,1,0.0,,0
+119,Stacja 119,nieznany,,50.025034,19.955148,1,0.0,,0
+120,Stacja 120,nieznany,,50.024961,19.955183,1,0.0,,0
+121,Stacja 121,nieznany,,50.024887,19.955218,1,0.0,,0
+122,Stacja 122,nieznany,,50.024814,19.955248,1,0.0,,0
+123,Stacja 123,nieznany,,50.025499,19.912506,1,0.0,,0
+124,Polenergia,eMobility,,50.045258,19.995585,2,0.0,CCS,1
+125,Pevna Energy,Pevna Energy,,50.059795,20.005436,2,11.0,Type2,0
+126,Lidl,Lidl,,50.103251,20.012741,2,0.0,,0
+127,Powerdot,Powerdot,,50.074827,20.013499,2,0.0,Type2;CCS;CHAdeMO,0
+128,GreenWay,GreenWay,,50.076182,20.014808,1,11.0,Type2,0
+129,MPK Kraków,MPK Kraków,,50.006234,20.011195,1,0.0,,0
+130,MPK Kraków,MPK Kraków,,50.086864,19.908802,1,0.0,,0
+131,MPK Kraków,MPK Kraków,,50.086664,19.908757,1,0.0,,0
+132,MPK Kraków,MPK Kraków,,50.086436,19.908973,1,0.0,,0
+133,MPK Kraków,MPK Kraków,,50.068988,19.94523,1,0.0,,0
+134,MPK Kraków,MPK Kraków,,50.068435,19.945326,1,0.0,,0
+135,EV+,EV+,,50.063186,19.908277,2,0.0,Type2,1
+136,EV+,EV+,,50.063064,19.908001,2,0.0,Type2,1
+137,EV+,EV+,,50.063107,19.908016,2,0.0,Type2,1
+138,EV+,EV+,,50.06315,19.908033,2,0.0,Type2,1
+139,EV+,EV+,,50.063195,19.908049,2,0.0,Type2,1
+140,EV+,EV+,,50.063238,19.908065,2,0.0,Type2,1
+141,NOXO. Campanile Kraków South,Noxo Energy Sp. z o.o.,,50.02928,19.909241,1,0.0,,0
+142,ChargeEuropa Park Handlowy Zakopianka,Charge Polska Sp. z o.o.,,50.01321,19.930382,1,0.0,,0
+143,ChargeEuropa Park Handlowy Zakopianka,Charge Polska Sp. z o.o.,,50.01614,19.93113,1,0.0,,0
+144,GO+EAuto,GO+EAuto,,50.057401,19.912125,2,50.0,Type2;CCS;CHAdeMO,1
+145,Lidl,Lidl,,50.005337,19.944819,3,60.0,Type2;CCS,1
+146,MPK Kraków,MPK Kraków,,50.030915,19.932499,3,0.0,Type2;CCS,0
+147,MPK Kraków,MPK Kraków,,50.030914,19.932615,3,0.0,Type2;CCS,0
+148,Qwello,Qwello,,50.046558,19.931144,1,0.0,,0
+149,Volvo,Volvo,,50.036829,19.949226,1,0.0,CCS,0
+150,Stacja 150,nieznany,,50.017608,20.043437,1,0.0,,0
+151,Stacja 151,nieznany,,50.017645,20.043423,1,0.0,,0
+152,Stacja 152,nieznany,,50.017677,20.043404,1,0.0,,0
+153,Lidl,Lidl,,50.08807,20.007216,2,60.0,Type2;CCS,0
+154,Lidl,Lidl,,50.092715,19.953414,2,0.0,,0
+155,Stacja 155,nieznany,,50.089384,19.984863,2,0.0,,0
+156,Stacja 156,nieznany,,50.03933,20.000349,2,0.0,,0
+157,ZTP Kraków,ZTP Kraków,,50.091037,19.840291,2,0.0,Type2,1
+158,Kaufland Polska Markety,Kaufland Polska Markety,,50.029897,19.910543,3,0.0,,0
+159,Elocity,Elocity,,50.01209,19.883964,1,0.0,,0
+160,Elocity,Elocity,,50.012086,19.883982,1,0.0,,0
+161,Leroy Merlin,Leroy Merlin,,50.013417,19.886696,1,0.0,,0
+162,Leroy Merlin,Leroy Merlin,,50.01342,19.88663,1,0.0,,0
+163,Stacja 163,nieznany,,50.068117,19.94711,1,0.0,,0
+164,Elocity,Elocity,,50.061764,19.972962,8,0.0,,0
+165,Stacja 165,nieznany,,50.106571,20.011254,1,0.0,,0
