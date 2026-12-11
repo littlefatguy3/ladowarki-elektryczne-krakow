@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stacje ładowania EV – Kraków</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+  :root {
+    --surface-0: #f6f6f4; --surface-1: #ffffff; --border: #e3e3e0;
+    --text-primary: #191919; --text-secondary: #666666;
+    --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --neutral: #9a9a9a;
+    --accent: #1b64be;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --surface-0: #111111; --surface-1: #191919; --border: #2e2e2e;
+      --text-primary: #efefef; --text-secondary: #9c9c9c;
+      --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --neutral: #7a7a7a;
+      --accent: #6aabf1;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+         background: var(--surface-0); color: var(--text-primary); }
+  header { padding: 20px 24px 8px; }
+  h1 { margin: 0; font-size: 22px; }
+  header p { margin: 4px 0 0; color: var(--text-secondary); }
+  main { display: grid; gap: 16px; padding: 16px 24px 32px;
+         grid-template-columns: minmax(0, 3fr) minmax(300px, 2fr); }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .card h2 { margin: 0 0 12px; font-size: 15px; }
+  .tiles { grid-column: 1 / -1; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+  .tile .value { font-size: 28px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .tile .label { color: var(--text-secondary); font-size: 13px; }
+  #map { height: 520px; border-radius: 8px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 13px; color: var(--text-secondary); }
+  .legend span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 50%;
+                         margin-right: 6px; background: var(--dot); vertical-align: -1px; }
+  .bars { display: grid; gap: 6px; }
+  .bar-row { display: grid; grid-template-columns: 130px 1fr 36px; align-items: center; gap: 8px; font-size: 13px; }
+  .bar-row .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--text-secondary); }
+  .bar-track { height: 16px; position: relative; }
+  .bar { height: 100%; background: var(--series-1); border-radius: 0 4px 4px 0; min-width: 2px; }
+  .bar-row:hover .bar { filter: brightness(1.12); }
+  .bar-row .count { font-variant-numeric: tabular-nums; text-align: right; }
+  .note { margin-top: 10px; font-size: 12px; color: var(--text-secondary); }
+  details { margin-top: 12px; font-size: 13px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  th, td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--border); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .downloads { display: flex; flex-wrap: wrap; gap: 8px; }
+  .downloads a { padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border);
+                 color: var(--accent); text-decoration: none; font-weight: 600; font-size: 13px; }
+  .downloads a:hover { background: var(--surface-0); }
+  #tooltip { position: fixed; pointer-events: none; background: var(--text-primary); color: var(--surface-1);
+             padding: 6px 8px; border-radius: 6px; font-size: 12px; display: none; z-index: 1000; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Stacje ładowania samochodów elektrycznych – Kraków</h1>
+  <p>Dane: © autorzy OpenStreetMap (ODbL). Mapa i wykres korzystają z REST API tego projektu.</p>
+</header>
+
+<main>
+  <section class="tiles" aria-label="Statystyki">
+    <div class="card tile"><div class="value" id="t-stacje">–</div><div class="label">stacji ładowania</div></div>
+    <div class="card tile"><div class="value" id="t-punkty">–</div><div class="label">punktów ładowania</div></div>
+    <div class="card tile"><div class="value" id="t-moc">–</div><div class="label">średnia moc [kW] (stacje z podaną mocą)</div></div>
+    <div class="card tile"><div class="value" id="t-24h">–</div><div class="label">stacji czynnych 24/7</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Mapa stacji według mocy ładowania</h2>
+    <div id="map"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+
+  <div style="display:grid; gap:16px; align-content:start;">
+    <section class="card">
+      <h2>Liczba stacji według operatora</h2>
+      <div class="bars" id="bars"></div>
+      <div class="note" id="bars-note" hidden>Pokazano 8 największych operatorów; pozostali zsumowani w „inni”.</div>
+      <details>
+        <summary>Tabela danych</summary>
+        <table id="table"><thead><tr><th>Operator</th><th class="num">Stacje</th><th class="num">Punkty</th></tr></thead><tbody></tbody></table>
+      </details>
+    </section>
+
+    <section class="card">
+      <h2>Pobierz dane</h2>
+      <div class="downloads">
+        <a href="/stacje.geojson?pobierz=1">GeoJSON</a>
+        <a href="/stacje.csv">CSV</a>
+        <a href="/stacje" target="_blank">JSON</a>
+        <a href="/statystyki" target="_blank">Statystyki (JSON)</a>
+        <a href="/api" target="_blank">Opis API</a>
+      </div>
+    </section>
+  </div>
+</main>
+<div id="tooltip" role="tooltip"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const css = getComputedStyle(document.documentElement);
+const CATEGORY_COLORS = {
+  "ultraszybka": css.getPropertyValue("--series-1").trim(),
+  "szybka": css.getPropertyValue("--series-2").trim(),
+  "wolna (AC)": css.getPropertyValue("--series-3").trim(),
+  "brak danych": css.getPropertyValue("--neutral").trim(),
+};
+const TOP_OPERATORS = 8;
+const fmt = new Intl.NumberFormat("pl-PL");
+const tooltip = document.getElementById("tooltip");
+
+function showTooltip(event, text) {
+  tooltip.textContent = text;
+  tooltip.style.display = "block";
+  tooltip.style.left = (event.clientX + 12) + "px";
+  tooltip.style.top = (event.clientY + 12) + "px";
+}
+function hideTooltip() { tooltip.style.display = "none"; }
+
+function renderTiles(stats) {
+  document.getElementById("t-stacje").textContent = fmt.format(stats.liczba_stacji);
+  document.getElementById("t-punkty").textContent = fmt.format(stats.liczba_punktow_ladowania ?? 0);
+  document.getElementById("t-moc").textContent = stats.srednia_moc_kw != null ? fmt.format(stats.srednia_moc_kw) : "–";
+  document.getElementById("t-24h").textContent = fmt.format(stats.stacje_calodobowe ?? 0);
+}
+
+function groupOperators(operators) {
+  const top = operators.slice(0, TOP_OPERATORS);
+  const rest = operators.slice(TOP_OPERATORS);
+  document.getElementById("bars-note").hidden = rest.length === 0;
+  if (rest.length) {
+    top.push({ operator: "inni", stacje: rest.reduce((s, o) => s + o.stacje, 0),
+               punkty: rest.reduce((s, o) => s + o.punkty, 0) });
+  }
+  return top;
+}
+
+function renderBars(operators) {
+  const rows = groupOperators(operators);
+  const max = Math.max(...rows.map(r => r.stacje));
+  const bars = document.getElementById("bars");
+  bars.innerHTML = "";
+  for (const row of rows) {
+    const el = document.createElement("div");
+    el.className = "bar-row";
+    el.innerHTML = `<span class="name"></span>
+      <div class="bar-track"><div class="bar" style="width:${(row.stacje / max) * 100}%"></div></div>
+      <span class="count">${row.stacje}</span>`;
+    el.querySelector(".name").textContent = row.operator;
+    el.addEventListener("mousemove", e => showTooltip(e, `${row.operator}: ${row.stacje} stacji, ${row.punkty} punktów`));
+    el.addEventListener("mouseleave", hideTooltip);
+    bars.appendChild(el);
+  }
+  const tbody = document.querySelector("#table tbody");
+  tbody.innerHTML = "";
+  for (const row of operators) {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td></td><td class="num">${row.stacje}</td><td class="num">${row.punkty}</td>`;
+    tr.firstChild.textContent = row.operator;
+    tbody.appendChild(tr);
+  }
+}
+
+function renderMap(geojson) {
+  const map = L.map("map").setView([50.0614, 19.9372], 12);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19, attribution: "© autorzy OpenStreetMap",
+  }).addTo(map);
+  const layer = L.geoJSON(geojson, {
+    pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
+      radius: 6, weight: 2, color: "#ffffff",
+      fillColor: CATEGORY_COLORS[feature.properties.kategoria] || CATEGORY_COLORS["brak danych"],
+      fillOpacity: 0.95,
+    }),
+    onEachFeature: (feature, marker) => {
+      const p = feature.properties;
+      marker.bindPopup(`<b>${escapeHtml(p.nazwa)}</b><br>Operator: ${escapeHtml(p.operator)}<br>
+        Moc: ${p.moc_kw ? p.moc_kw + " kW" : "brak danych"}<br>Punkty: ${p.liczba_punktow}<br>
+        Złącza: ${escapeHtml(p.zlacza || "brak danych")}`);
+    },
+  }).addTo(map);
+  if (geojson.features.length) map.fitBounds(layer.getBounds(), { padding: [20, 20] });
+
+  const legend = document.getElementById("legend");
+  for (const [name, color] of Object.entries(CATEGORY_COLORS)) {
+    const span = document.createElement("span");
+    span.style.setProperty("--dot", color);
+    span.textContent = name;
+    legend.appendChild(span);
+  }
+}
+
+function escapeHtml(text) {
+  const div = document.createElement("div");
+  div.textContent = text ?? "";
+  return div.innerHTML;
+}
+
+Promise.all([fetch("/statystyki").then(r => r.json()), fetch("/stacje.geojson").then(r => r.json())])
+  .then(([stats, geojson]) => {
+    renderTiles(stats);
+    renderBars(stats.wg_operatorow);
+    renderMap(geojson);
+  });
+</script>
+</body>
+</html>
