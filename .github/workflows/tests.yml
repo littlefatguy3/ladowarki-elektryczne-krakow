@@ -1,0 +1,41 @@
+name: Testy
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalacja zależności
+        run: pip install -r requirements.txt
+
+      - name: Testy automatyczne
+        run: pytest -v
+
+  docker:
+    runs-on: ubuntu-latest
+    needs: pytest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Budowa obrazu Dockera
+        run: docker build -t ladowarki-ev .
+
+      - name: Test uruchomienia kontenera
+        run: |
+          docker run -d --name ladowarki -p 5000:5000 ladowarki-ev
+          for i in $(seq 1 15); do
+            curl -sf http://localhost:5000/statystyki && exit 0
+            sleep 1
+          done
+          docker logs ladowarki
+          exit 1
