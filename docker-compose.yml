@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: ladowarki-api
+    ports:
+      - "5000:5000"
+    environment:
+      LADOWARKI_DATA_DIR: /app/data
+      LADOWARKI_DB: /app/data/ladowarki.sqlite
+    volumes:
+      # folder data/ z komputera jest widoczny w kontenerze - baza SQLite
+      # i pobrane dane przetrwają usunięcie kontenera
+      - ./data:/app/data
+    restart: unless-stopped

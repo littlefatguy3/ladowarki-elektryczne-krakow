@@ -1,0 +1,11 @@
+.git
+.github
+.vscode
+.idea
+__pycache__
+*.pyc
+.pytest_cache
+tests
+docs
+data/*.sqlite
+data/*.geojson
