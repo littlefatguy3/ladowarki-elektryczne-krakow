@@ -1,0 +1,3568 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-10T04:04:21Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/19980872",
+      "properties": {
+        "@id": "relation/19980872",
+        "amenity": "charging_station",
+        "capacity": "6",
+        "operator": "ZTP Kraków",
+        "ref:EU:EVSE:pool": "PL*PYU*P80A54F18",
+        "socket:type2_cable": "6",
+        "socket:type2_cable:output": "22 kW",
+        "type": "site",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9295705,
+          50.0006116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1079080082",
+      "properties": {
+        "@id": "way/1079080082",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8968404,
+          49.9981251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1189856542",
+      "properties": {
+        "@id": "way/1189856542",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "operator": "Kaufland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9355805,
+          50.0846909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1301967059",
+      "properties": {
+        "@id": "way/1301967059",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "construction",
+        "name": "EV Ładowanie",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9356942,
+          50.0289576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1343862976",
+      "properties": {
+        "@id": "way/1343862976",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "15",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9584513,
+          50.0253322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1343862977",
+      "properties": {
+        "@id": "way/1343862977",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "36",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9562686,
+          50.0259792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1387856560",
+      "properties": {
+        "@id": "way/1387856560",
+        "access": "private",
+        "amenity": "charging_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9587595,
+          50.0248565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1387856562",
+      "properties": {
+        "@id": "way/1387856562",
+        "access": "private",
+        "amenity": "charging_station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9585764,
+          50.025053
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1395856080",
+      "properties": {
+        "@id": "way/1395856080",
+        "amenity": "charging_station",
+        "brand": "GO+EAUTO",
+        "capacity": "8",
+        "fee": "yes",
+        "operator": "GO+EAuto",
+        "ref:EU:EVSE": "PL*MYE*EGOS10002;PL*MYE*EGOS10010;PL*MYE*EGOS10182;PL*MYE*EGOS10183",
+        "ref:EU:EVSE:pool": "PL*MYE*PGOL00001",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9509313,
+          50.0948725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1414475642",
+      "properties": {
+        "@id": "way/1414475642",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "greenway",
+        "capacity": "1",
+        "fee": "yes",
+        "frequency": "50",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:EVSE": "PL*7R5*EL1575111",
+        "ref:EU:EVSE:pool": "PL*7R5*PGWPL1575",
+        "socket:type2": "1",
+        "socket:type2:output": "11 kW",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8196884,
+          50.0353107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1441912565",
+      "properties": {
+        "@id": "way/1441912565",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "brand": "Ekoenergetyka",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0054461,
+          50.0882146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1451050791",
+      "properties": {
+        "@id": "way/1451050791",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "2xAC",
+        "capacity": "4",
+        "operator": "Copernic GO",
+        "ref": "Copernic GO",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8956493,
+          50.0718265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1451069984",
+      "properties": {
+        "@id": "way/1451069984",
+        "access": "private",
+        "amenity": "charging_station",
+        "authentication:contactless": "yes",
+        "capacity": "2",
+        "charging_station:output": "45 kW",
+        "covered": "no",
+        "description": "Wyłącznie dla pojazdów służbowych Gminy Miejskiej Kraków",
+        "fee": "no",
+        "motorcar": "yes",
+        "opening_hours": "24/7",
+        "operator": "Gmina Miejska Kraków",
+        "socket:type2_cable": "2",
+        "socket:type2_cable:output": "22 kW; 22 KW",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9506332,
+          50.0459704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1451075369",
+      "properties": {
+        "@id": "way/1451075369",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "contact:website": "https://greenwaypolska.pl/",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "greenway",
+        "operator": "Semaco Real Estate",
+        "parking:fee": "no",
+        "phone": "+48 58 325 10 77",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "60kW",
+        "website": "https://www.plugshare.com/location/584593",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9868459,
+          50.0699453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1451083440",
+      "properties": {
+        "@id": "way/1451083440",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "mobile": "+48 502 167 536",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "Orlen",
+        "opening_hours": "24/7",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "operator:wikipedia": "pl:Orlen",
+        "parking:fee": "no",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50kW",
+        "socket:type2_cable": "1",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50kW",
+        "website": "https://www.plugshare.com/location/191462",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9794088,
+          50.0690297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1451450303",
+      "properties": {
+        "@id": "way/1451450303",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9880483,
+          50.0701531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1453993455",
+      "properties": {
+        "@id": "way/1453993455",
+        "access": "yes",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Kaufland",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0062387,
+          50.0896054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454870754",
+      "properties": {
+        "@id": "way/1454870754",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "description": "Ładowarka Pantografowa Komunikacji Miejskiej",
+        "operator": "MPK Kraków",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0158246,
+          50.0128372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454870755",
+      "properties": {
+        "@id": "way/1454870755",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Ładowarka Pantografowa Komunikacji Miejskiej",
+        "operator": "MPK Kraków",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0157137,
+          50.0127192
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454872654",
+      "properties": {
+        "@id": "way/1454872654",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0216438,
+          50.0145204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1454895941",
+      "properties": {
+        "@id": "way/1454895941",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Ładowarka Pantografowa Komunikacji Miejskiej",
+        "operator": "MPK Kraków",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9703605,
+          50.0148221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1465157897",
+      "properties": {
+        "@id": "way/1465157897",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9383956,
+          50.0302543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1475259050",
+      "properties": {
+        "@id": "way/1475259050",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "socket:type2": "1",
+        "socket:type2_combo": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9284072,
+          50.1016602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1492736905",
+      "properties": {
+        "@id": "way/1492736905",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "ZTP Kraków",
+        "socket:type2": "2",
+        "socket:type2:output": "22,1kW",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0235324,
+          50.0155705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1494360683",
+      "properties": {
+        "@id": "way/1494360683",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "socket:type2": "1",
+        "socket:type2_combo": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8479727,
+          50.0680541
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1497916141",
+      "properties": {
+        "@id": "way/1497916141",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0399002,
+          50.0852837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1498622941",
+      "properties": {
+        "@id": "way/1498622941",
+        "amenity": "charging_station",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Polenergia",
+        "payment:cash": "no",
+        "payment:contactless": "yes",
+        "socket:chademo": "0",
+        "socket:schuko": "0",
+        "socket:type2": "0",
+        "socket:type2_cable": "0",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "149 kW",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9284332,
+          50.1019355
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1498630274",
+      "properties": {
+        "@id": "way/1498630274",
+        "access": "yes",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "payment:cash": "no",
+        "payment:contactless": "yes",
+        "socket:type2": "1",
+        "socket:type2_combo": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9288613,
+          50.1030227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1501116928",
+      "properties": {
+        "@id": "way/1501116928",
+        "amenity": "charging_station",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9604968,
+          50.0450653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1502565954",
+      "properties": {
+        "@id": "way/1502565954",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "operator:wikidata": "Q151954",
+        "socket:type2": "1",
+        "socket:type2_combo": "2",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9052938,
+          50.0061922
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1513211271",
+      "properties": {
+        "@id": "way/1513211271",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Equay",
+        "payment:account_cards": "yes",
+        "payment:app": "yes",
+        "socket:type2": "2",
+        "socket:type2:current": "32",
+        "socket:type2:voltage": "400",
+        "website": "https://equay.pl",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0123594,
+          50.0595144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1527506460",
+      "properties": {
+        "@id": "way/1527506460",
+        "amenity": "charging_station",
+        "name": "Orlen",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "socket:chademo": "1",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:output": "43",
+        "socket:type2_combo": "1",
+        "wikimedia_commons": "Category:Kraków Jerzmanowskiego 39 Orlen Charging station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0100566,
+          50.0103125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1533309671",
+      "properties": {
+        "@id": "way/1533309671",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "GO+EAuto",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0479858,
+          50.0815511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1535047754",
+      "properties": {
+        "@id": "way/1535047754",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "covered": "no",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9595354,
+          50.0045753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1536296381",
+      "properties": {
+        "@id": "way/1536296381",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "description": "Ładowarka Pantografowa Komunikacji Publicznej",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.933,
+          50.0461694
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1562069546",
+      "properties": {
+        "@id": "way/1562069546",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Powerdot",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9869364,
+          50.0171475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1576167978",
+      "properties": {
+        "@id": "way/1576167978",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "socket:type2": "1",
+        "socket:type2:output": "22 kW",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "60 kW;60 kW",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9768007,
+          50.0677145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1579946379",
+      "properties": {
+        "@id": "way/1579946379",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "emergency": "designated",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "socket:domestic": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.998591,
+          50.00845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1582486219",
+      "properties": {
+        "@id": "way/1582486219",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "Qwello Polska",
+        "opening_hours": "24/7",
+        "parking:fee": "yes",
+        "ref": "PL-QWC-PEXHMPW10",
+        "socket:type2_cable": "2",
+        "socket:type2_cable:output": "11 kW;11 kW",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "20 kW;20 kW",
+        "website": "https://evstar.pl/stacje-ladowania/krakow/filipa-eisenberga-4-3732",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9662945,
+          50.0699714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1582494906",
+      "properties": {
+        "@id": "way/1582494906",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "6",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Pevna Energy",
+        "parking:fee": "yes",
+        "ref": "PEVNA ENERGY_KRAKÓW_BUNSCHA",
+        "ref:EU:EVSE": "PL-PEV-P0003KRBU",
+        "socket:type2_combo": "6",
+        "socket:type2_combo:output": "540 kW;540 kW;540 kW;540 kW;540 kW;540 kW",
+        "website": "https://evstar.pl/stacje-ladowania/krakow/pevna-energy-bunscha-19-6340",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8870017,
+          50.0123998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583269627",
+      "properties": {
+        "@id": "way/1583269627",
+        "amenity": "charging_station",
+        "authentication:app": "yes",
+        "authentication:none": "yes",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "Elocity",
+        "operator": "Lidl",
+        "ref": "PL-Q55-P01171001",
+        "socket:type2": "1",
+        "socket:type2:output": "22 kW",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "60 kW;60 kW",
+        "website": "https://evstar.pl/stacje-ladowania/krakow/lidl-wincentego-witosa-4-n-a-1540",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9642719,
+          50.0138516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583278885",
+      "properties": {
+        "@id": "way/1583278885",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "Mo-Su 04:30-02:30",
+        "parking:fee": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9485734,
+          50.0129218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1583282424",
+      "properties": {
+        "@id": "way/1583282424",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "network": "Powerdot",
+        "operator": "Biedronka",
+        "parking:fee": "yes",
+        "ref": "PL-WUA-PDOT00339",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "120 kW;120 kW",
+        "website": "https://evstar.pl/stacje-ladowania/krakow/biedronka-polomskiego-14-2689",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9449618,
+          50.0190568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1590152618",
+      "properties": {
+        "@id": "way/1590152618",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9948857,
+          50.0659414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4622362935",
+      "properties": {
+        "@id": "node/4622362935",
+        "addr:city": "Kraków",
+        "addr:housenumber": "60",
+        "addr:postcode": "31-358",
+        "addr:street": "Jasnogórska",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "fee": "no",
+        "manufacturer": "DBT",
+        "motorcar": "yes",
+        "operator": "Nissan",
+        "operator:wikidata": "Q20165",
+        "socket:chademo": "1",
+        "source": "https://www.plugshare.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8904467,
+          50.0991166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4910302263",
+      "properties": {
+        "@id": "node/4910302263",
+        "addr:city": "Kraków",
+        "addr:housenumber": "13A",
+        "addr:postcode": "31-038",
+        "addr:street": "Starowiślna",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "ABB",
+        "operator:wikidata": "Q52825",
+        "parking:fee": "yes",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1",
+        "source": "https://www.plugshare.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9429402,
+          50.0576557
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4910346135",
+      "properties": {
+        "@id": "node/4910346135",
+        "addr:city": "Kraków",
+        "addr:housenumber": "30",
+        "addr:postcode": "30-059",
+        "addr:street": "Aleja Adama Mickiewicza",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "description": "need ask to permission",
+        "operator": "E.ON",
+        "operator:wikidata": "Q270223",
+        "parking:fee": "yes",
+        "socket:type2": "4",
+        "source": "https://www.plugshare.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9178761,
+          50.0659801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4910367979",
+      "properties": {
+        "@id": "node/4910367979",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "RF card at the reception desk",
+        "opening_hours": "Mo-Fr 08:00-17:00, Sa 09:00-14:00",
+        "socket:type2_cable": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9925015,
+          50.0253591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4910381829",
+      "properties": {
+        "@id": "node/4910381829",
+        "addr:city": "Kraków",
+        "addr:housenumber": "43",
+        "addr:postcode": "31-534",
+        "addr:street": "Podgórska",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Blue park zone, sector F5",
+        "operator": "Galeria Kazimierz",
+        "parking:fee": "yes",
+        "socket:type2": "2",
+        "source": "https://www.plugshare.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9544187,
+          50.054274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5568251178",
+      "properties": {
+        "@id": "node/5568251178",
+        "access": "private",
+        "amenity": "charging_station",
+        "authentication:none": "no",
+        "bus": "yes",
+        "capacity": "1",
+        "covered": "no",
+        "description": "charging port for busses",
+        "description:pl": "ładowarka autobusów elektrycznych",
+        "fee": "no",
+        "hgv": "no",
+        "level": "-1",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków",
+        "operator:wikidata": "Q11780297"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9490437,
+          50.0686948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5723409501",
+      "properties": {
+        "@id": "node/5723409501",
+        "amenity": "charging_station",
+        "bicycle": "designated",
+        "capacity": "8",
+        "covered": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9464645,
+          50.0699252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5834242901",
+      "properties": {
+        "@id": "node/5834242901",
+        "amenity": "charging_station",
+        "brand": "GreenWay",
+        "brand:wikidata": "Q116450281",
+        "capacity": "2",
+        "fee": "yes",
+        "note": "Jednocześnie można używać albo Chademo albo Type2-Combo (wspólny EVSE).",
+        "note:en": "Only one out of Chademo and Type2-Combo can be used at the same time (they share the EVSE).",
+        "opening_hours": "24/7",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:EVSE": "PL*GWN*E85522501;PL*GWN*E85522502",
+        "ref:EU:EVSE:pool": "PL*GWN*P83126474",
+        "socket:chademo": "1",
+        "socket:chademo:frequency": "0",
+        "socket:chademo:output": "50 kW",
+        "socket:type2": "1",
+        "socket:type2:frequency": "50",
+        "socket:type2:output": "22 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "50 kW",
+        "voltage": "400",
+        "website": "https://greenwaypolska.pl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8967107,
+          50.0916073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5834242902",
+      "properties": {
+        "@id": "node/5834242902",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "fee": "yes",
+        "opening_hours": "24/7",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1",
+        "website": "https://greenwaypolska.pl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9989491,
+          50.0742755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6087582325",
+      "properties": {
+        "@id": "node/6087582325",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Obydwie ładowarki DC współdzielą numer EVSE, co sugeruje możliwość używania tylko jednej na raz. Na stacji oznaczenie zgodne z type2, ale zdecydowanie jest tam type2_cable.",
+        "description:en": "Both DC chargers share their EVSE ref, suggesting only one can be used at any given time. The station carries a type2 sticker, but it's clearly a type2_cable.",
+        "fee": "yes",
+        "opening_hours": "24/7",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:EVSE": "PL*7R5*EL0058111;PL*7R5*EL0058123",
+        "ref:EU:EVSE:pool": "PL*7R5*PGWPL0058",
+        "socket:chademo": "1",
+        "socket:chademo:frequency": "0",
+        "socket:chademo:output": "50 kW",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:frequency": "50",
+        "socket:type2_cable:output": "22 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "50 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9486354,
+          50.0053836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7836985308",
+      "properties": {
+        "@id": "node/7836985308",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "manufacturer": "Setec power",
+        "operator": "GO+EAuto",
+        "socket:chademo": "1",
+        "socket:chademo:current": "100",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:current": "100"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0074873,
+          50.0635976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7856811793",
+      "properties": {
+        "@id": "node/7856811793",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity:motorcar": "3",
+        "covered": "no",
+        "fee": "yes",
+        "manufacturer": "Setec power",
+        "name": "Go+EAuto",
+        "operator": "GO+EAuto",
+        "socket:chademo": "1",
+        "socket:chademo:current": "100",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:current": "100",
+        "website": "https://gopluseauto.pl/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0000656,
+          50.0646672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7856811794",
+      "properties": {
+        "@id": "node/7856811794",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "covered": "no",
+        "fee": "yes",
+        "manufacturer": "Setec power",
+        "name": "Greenway",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "socket:chademo": "1",
+        "socket:chademo:output": "50",
+        "socket:type2": "1",
+        "socket:type2:output": "22",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9989577,
+          50.0644697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8088435130",
+      "properties": {
+        "@id": "node/8088435130",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Urząd Miasta Krakowa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9373119,
+          50.0585435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8223801359",
+      "properties": {
+        "@id": "node/8223801359",
+        "access": "private",
+        "amenity": "charging_station",
+        "fee": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9595177,
+          50.0258962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8223829032",
+      "properties": {
+        "@id": "node/8223829032",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "Ładowarka Pantografowa Komunikacji Miejskiej",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9304055,
+          50.0963247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8249757727",
+      "properties": {
+        "@id": "node/8249757727",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "GO+EAuto",
+        "ref": "1050",
+        "socket:chademo": "1",
+        "socket:type2_cable": "1",
+        "socket:type2_combo": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9284678,
+          50.0719092
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8917821822",
+      "properties": {
+        "@id": "node/8917821822",
+        "amenity": "charging_station",
+        "capacity": "4",
+        "fee": "yes",
+        "motorcar": "yes",
+        "opening_hours": "24/7",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_cable": "1",
+        "socket:type2_combo": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9804919,
+          50.0944066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9296296047",
+      "properties": {
+        "@id": "node/9296296047",
+        "amenity": "charging_station",
+        "brand": "GreenWay",
+        "brand:wikidata": "Q116450281",
+        "capacity": "2",
+        "fee": "yes",
+        "frequency": "0",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:EVSE": "PL*7R5*EL0097112;PL*7R5*EL0097121",
+        "ref:EU:EVSE:pool": "PL*7R5*PGWPL0097",
+        "socket:chademo": "1",
+        "socket:chademo:output": "62 kW",
+        "socket:type2": "1",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:output": "85 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8085722,
+          50.0732871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9300982192",
+      "properties": {
+        "@id": "node/9300982192",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "GreenWay"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9461107,
+          50.0771039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9301092063",
+      "properties": {
+        "@id": "node/9301092063",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:EVSE": "PL*7R5*EL0175111;PL*7R5*EL0175133",
+        "ref:EU:EVSE:pool": "PL*7R5*PGWPL0175"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9223179,
+          50.0911625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9307180291",
+      "properties": {
+        "@id": "node/9307180291",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "frequency": "50",
+        "operator": "Tauron",
+        "operator:wikidata": "Q2397198",
+        "ref:EU:EVSE": "PL*BB4*EUKU3ZQXP;PL*BB4*ET6Q9EWY5",
+        "ref:EU:EVSE:pool": "PL*BB4*P00004405",
+        "socket:type2": "2",
+        "socket:type2:output": "22 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9466603,
+          50.0892228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9309469698",
+      "properties": {
+        "@id": "node/9309469698",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "GO+EAuto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9141536,
+          50.0474506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9309535783",
+      "properties": {
+        "@id": "node/9309535783",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "GO+EAuto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9313137,
+          50.0141874
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9309546846",
+      "properties": {
+        "@id": "node/9309546846",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "GO+EAuto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8970898,
+          50.0700492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9310155926",
+      "properties": {
+        "@id": "node/9310155926",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "GO+EAuto"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8913052,
+          50.0159499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9312277882",
+      "properties": {
+        "@id": "node/9312277882",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "operator": "Elocity"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8950859,
+          50.0784175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9319305082",
+      "properties": {
+        "@id": "node/9319305082",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "operator:wikipedia": "pl:Polski Koncern Naftowy Orlen",
+        "ref": "813601",
+        "ref:EU:EVSE": "PL*PKN*E81360101;PL*PKN*E81360102;PL*PKN*E81360103",
+        "ref:EU:EVSE:pool": "PL*PKN*P81360000"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9772627,
+          50.0458944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9319404284",
+      "properties": {
+        "@id": "node/9319404284",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "operator:wikipedia": "pl:Polski Koncern Naftowy Orlen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8934438,
+          50.0712676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9329591806",
+      "properties": {
+        "@id": "node/9329591806",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "operator:wikipedia": "pl:Polski Koncern Naftowy Orlen"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9102321,
+          50.0750938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9366895638",
+      "properties": {
+        "@id": "node/9366895638",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Revnet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9298662,
+          50.01054
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9366901732",
+      "properties": {
+        "@id": "node/9366901732",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "GreenWay",
+        "brand:wikidata": "Q116450281",
+        "capacity": "2",
+        "charge": "2.06 PLN / kWh",
+        "frequency": "50",
+        "manufacturer": "Circontrol SA",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref": "PL*GWIE0840*1*1;PL*GWIE0840*1*2",
+        "ref:EU:EVSE": "PL*GWN*E57261501;PL*GWN*E57261502",
+        "ref:EU:EVSE:pool": "PL*GWN*P15670456",
+        "socket:type2": "2",
+        "socket:type2:current": "64 A",
+        "socket:type2:output": "22 kW",
+        "socket:type2:voltage": "400"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8935348,
+          50.0887445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9633513432",
+      "properties": {
+        "@id": "node/9633513432",
+        "amenity": "charging_station",
+        "authentication:nfc": "yes",
+        "brand": "NOXO ENERGY",
+        "capacity": "1",
+        "motorcar": "yes",
+        "operator": "NOXO ENERGY",
+        "phone": "+48 22 4794040",
+        "socket:type2": "1",
+        "website": "https://www.noxo.energy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.1519954,
+          50.0681048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9893655076",
+      "properties": {
+        "@id": "node/9893655076",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "ABB",
+        "operator:wikidata": "Q52825",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1",
+        "website": "https://zaplac.elo.city/50.0666710468/19.919901173562"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9200368,
+          50.0666516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10093493640",
+      "properties": {
+        "@id": "node/10093493640",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "operator": "Elocity",
+        "operator:wikidata": "Q129964130"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9047948,
+          50.0686326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10705592489",
+      "properties": {
+        "@id": "node/10705592489",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9047913,
+          50.085393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10705592490",
+      "properties": {
+        "@id": "node/10705592490",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9048136,
+          50.085447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10705592491",
+      "properties": {
+        "@id": "node/10705592491",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9048395,
+          50.0854998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10813290505",
+      "properties": {
+        "@id": "node/10813290505",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Chademo and Type 2 Combo are under the same EVSE (...)82190101 ref.",
+        "description:pl": "Chademo i Type 2 Combo są pod wspólnym numerem EVSE (...)82190101.",
+        "operator": "Orlen",
+        "operator:wikidata": "Q971649",
+        "ref": "821901",
+        "ref:EU:EVSE": "PL*PKN*E82190101;PL*PKN*E82190102",
+        "ref:EU:EVSE:pool": "PL*PKN*P82190000",
+        "socket:chademo": "1",
+        "socket:chademo:frequency": "0",
+        "socket:chademo:output": "50 kW",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:frequency": "50",
+        "socket:type2_cable:output": "44 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "50 kW",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9479051,
+          50.0771938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10913428379",
+      "properties": {
+        "@id": "node/10913428379",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9208177,
+          50.0797891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11035307993",
+      "properties": {
+        "@id": "node/11035307993",
+        "access": "private",
+        "amenity": "charging_station",
+        "description": "tylko dla urzędników"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0468842,
+          50.0791509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11072092221",
+      "properties": {
+        "@id": "node/11072092221",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0109752,
+          50.020936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11101632746",
+      "properties": {
+        "@id": "node/11101632746",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "Ładowarka Pantografowa Komunikacji Miejskiej",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9303589,
+          50.0961878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11374398339",
+      "properties": {
+        "@id": "node/11374398339",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9902597,
+          50.0164333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11447096312",
+      "properties": {
+        "@id": "node/11447096312",
+        "access": "customers",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "3",
+        "customers": "Hotel Krowodrza",
+        "description": "Charging capacity of 3, but only 2 physical spaces assigned to charging. Available to hotel customers only.",
+        "description:pl": "Możliowść ładowania 3 pojazdów, ale tylko dwa miejsca parkingowe wyznaczone pod ładowanie. Dostępna tylko dla klientów hotelu.",
+        "opening_hours": "24/7",
+        "operator": "Zakład Doskonalenia Zawodowego w Krakowie",
+        "ref:EU:EVSE": "PL*PDX*E00000001;PL*PDX*E00000002;PL*PDX*E00000003",
+        "ref:EU:EVSE:pool": "PL*PDX*P00000001",
+        "socket:chademo": "1",
+        "socket:chademo:frequency": "0",
+        "socket:chademo:output": "50 kW",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:frequency": "50",
+        "socket:type2_cable:output": "22 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "50 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9295412,
+          50.0837246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11492610458",
+      "properties": {
+        "@id": "node/11492610458",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "Ładowarka Pantografowa",
+        "operator": "ZTP Kraków",
+        "operator:wikidata": "Q110401950"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9629539,
+          50.1041973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11492610459",
+      "properties": {
+        "@id": "node/11492610459",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "name": "Ładowarka Pantografowa",
+        "operator": "ZTP Kraków",
+        "operator:wikidata": "Q110401950"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9632473,
+          50.104187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11802832169",
+      "properties": {
+        "@id": "node/11802832169",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9914793,
+          50.0861737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11804447246",
+      "properties": {
+        "@id": "node/11804447246",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0003491,
+          50.0393298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11831692716",
+      "properties": {
+        "@id": "node/11831692716",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Tesla Supercharger",
+        "brand:wikidata": "Q17089620",
+        "capacity": "16",
+        "fee": "yes",
+        "level": "-1",
+        "name": "Krakow Supercharger",
+        "opening_hours": "24/7",
+        "operator": "Tesla",
+        "operator:wikidata": "Q478214",
+        "ref:tesla": "Krakow422",
+        "short_name": "Tesla",
+        "socket:type2_combo": "16",
+        "socket:type2_combo:output": "250 kW",
+        "website": "https://www.tesla.com/findus/location/supercharger/Krakow422"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9509666,
+          50.0275733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12071601079",
+      "properties": {
+        "@id": "node/12071601079",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.952541,
+          50.0274421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12310549578",
+      "properties": {
+        "@id": "node/12310549578",
+        "amenity": "charging_station",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0093081,
+          50.1059891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12368252119",
+      "properties": {
+        "@id": "node/12368252119",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Excon"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0101667,
+          50.0109449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229283",
+      "properties": {
+        "@id": "node/12434229283",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9557247,
+          50.0248181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229284",
+      "properties": {
+        "@id": "node/12434229284",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9556937,
+          50.0248893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229285",
+      "properties": {
+        "@id": "node/12434229285",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9556632,
+          50.0249599
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229286",
+      "properties": {
+        "@id": "node/12434229286",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9556294,
+          50.0250341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229287",
+      "properties": {
+        "@id": "node/12434229287",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9555965,
+          50.0251086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229288",
+      "properties": {
+        "@id": "node/12434229288",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9555599,
+          50.0251847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229289",
+      "properties": {
+        "@id": "node/12434229289",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9555266,
+          50.0252574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229290",
+      "properties": {
+        "@id": "node/12434229290",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9554918,
+          50.0253313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229291",
+      "properties": {
+        "@id": "node/12434229291",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9554599,
+          50.025407
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229292",
+      "properties": {
+        "@id": "node/12434229292",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9554232,
+          50.0254785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229293",
+      "properties": {
+        "@id": "node/12434229293",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9552222,
+          50.0254061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229294",
+      "properties": {
+        "@id": "node/12434229294",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9552504,
+          50.025328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229295",
+      "properties": {
+        "@id": "node/12434229295",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9552918,
+          50.0252628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229296",
+      "properties": {
+        "@id": "node/12434229296",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9553218,
+          50.0251826
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229297",
+      "properties": {
+        "@id": "node/12434229297",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9553566,
+          50.0251129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229298",
+      "properties": {
+        "@id": "node/12434229298",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9553885,
+          50.0250374
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229299",
+      "properties": {
+        "@id": "node/12434229299",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9554237,
+          50.0249614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434229300",
+      "properties": {
+        "@id": "node/12434229300",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9554556,
+          50.0248878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276901",
+      "properties": {
+        "@id": "node/12434276901",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.955489,
+          50.0248133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276902",
+      "properties": {
+        "@id": "node/12434276902",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9550814,
+          50.0251847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276903",
+      "properties": {
+        "@id": "node/12434276903",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9551171,
+          50.0251111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276904",
+      "properties": {
+        "@id": "node/12434276904",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.955148,
+          50.0250338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276905",
+      "properties": {
+        "@id": "node/12434276905",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9551828,
+          50.0249608
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276906",
+      "properties": {
+        "@id": "node/12434276906",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9552176,
+          50.0248866
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12434276907",
+      "properties": {
+        "@id": "node/12434276907",
+        "access": "private",
+        "amenity": "charging_station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9552485,
+          50.0248136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12475946854",
+      "properties": {
+        "@id": "node/12475946854",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9125059,
+          50.0254994
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12537417484",
+      "properties": {
+        "@id": "node/12537417484",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "name": "Polenergia",
+        "opening_hours": "24/7",
+        "operator": "eMobility",
+        "socket:type2_combo": "2",
+        "website": "https://polenergia-emobility.pl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9955852,
+          50.0452576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12725852351",
+      "properties": {
+        "@id": "node/12725852351",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes",
+        "operator": "Pevna Energy",
+        "socket:type2": "2",
+        "socket:type2:output": "11 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0054358,
+          50.0597948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12798171741",
+      "properties": {
+        "@id": "node/12798171741",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "operator:wikidata": "Q151954"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0127406,
+          50.1032509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12827881812",
+      "properties": {
+        "@id": "node/12827881812",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "Powerdot",
+        "brand:wikidata": "Q123574541",
+        "capacity": "2",
+        "fee": "yes",
+        "name": "Powerdot",
+        "operator": "Powerdot",
+        "operator:wikidata": "Q123574541",
+        "ref:EU:ESVE": "PL*WUA*EPDOT0814;PL*WUA*EPDOT0815",
+        "ref:EU:ESVE:pool": "PL*WUA*PDOT00377",
+        "socket:chademo": "1",
+        "socket:type2": "1",
+        "socket:type2_combo": "1"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0134985,
+          50.0748265
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12827881831",
+      "properties": {
+        "@id": "node/12827881831",
+        "access": "yes",
+        "amenity": "charging_station",
+        "brand": "GreenWay",
+        "capacity": "1",
+        "fee": "yes",
+        "operator": "GreenWay",
+        "operator:wikidata": "Q116450281",
+        "ref:EU:ESVE": "PL*7R5*EL1040111",
+        "ref:EU:ESVE:pool": "PL*7R5*PGWPL1040",
+        "socket:type2": "1",
+        "socket:type2:output": "11 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0148079,
+          50.0761818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12857585706",
+      "properties": {
+        "@id": "node/12857585706",
+        "amenity": "charging_station",
+        "capacity": "1",
+        "covered": "no",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0111948,
+          50.0062345
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12857585887",
+      "properties": {
+        "@id": "node/12857585887",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "1",
+        "covered": "no",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9088018,
+          50.0868645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12857585888",
+      "properties": {
+        "@id": "node/12857585888",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "1",
+        "covered": "no",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9087572,
+          50.0866642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12857585889",
+      "properties": {
+        "@id": "node/12857585889",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "1",
+        "covered": "no",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9089732,
+          50.0864364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12883986621",
+      "properties": {
+        "@id": "node/12883986621",
+        "access": "private",
+        "amenity": "charging_station",
+        "authentication:none": "no",
+        "capacity": "1",
+        "covered": "no",
+        "description": "charging port for busses",
+        "description:pl": "ładowarka autobusów elektrycznych",
+        "fee": "no",
+        "hgv": "no",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków",
+        "operator:wikidata": "Q11780297"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9452303,
+          50.0689881
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12883986622",
+      "properties": {
+        "@id": "node/12883986622",
+        "access": "private",
+        "amenity": "charging_station",
+        "authentication:none": "no",
+        "capacity": "1",
+        "covered": "no",
+        "description": "charging port for busses",
+        "description:pl": "ładowarka autobusów elektrycznych",
+        "fee": "no",
+        "hgv": "no",
+        "highway": "street_lamp",
+        "lamp_ref": "II/13",
+        "location:transition": "yes",
+        "motorcar": "no",
+        "motorcycle": "no",
+        "operator": "MPK Kraków",
+        "operator:wikidata": "Q11780297",
+        "power": "catenary_mast",
+        "ref": "PA01-23",
+        "switch": "disconnector",
+        "switch:devices": "2",
+        "switch:ref": "3105;3125"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9453257,
+          50.0684348
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12899708946",
+      "properties": {
+        "@id": "node/12899708946",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL605",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9082768,
+          50.0631855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12905989199",
+      "properties": {
+        "@id": "node/12905989199",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL600",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9080011,
+          50.0630642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12905989200",
+      "properties": {
+        "@id": "node/12905989200",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL601",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.908016,
+          50.0631065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12906037901",
+      "properties": {
+        "@id": "node/12906037901",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL602",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9080332,
+          50.06315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12906037902",
+      "properties": {
+        "@id": "node/12906037902",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL603",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9080486,
+          50.063195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12906037903",
+      "properties": {
+        "@id": "node/12906037903",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "hgv": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "opening_hours": "24/7",
+        "operator": "EV+",
+        "parking:fee": "yes",
+        "ref": "EVPPL604",
+        "socket:type2": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9080647,
+          50.0632381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12966852701",
+      "properties": {
+        "@id": "node/12966852701",
+        "addr:housenumber": "28",
+        "addr:street": "Stefana Grota-Roweckiego",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity:motorcar": "2",
+        "name": "NOXO. Campanile Kraków South",
+        "operator": "Noxo Energy Sp. z o.o.",
+        "website": "https://noxo.energy/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9092409,
+          50.0292799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12974206902",
+      "properties": {
+        "@id": "node/12974206902",
+        "addr:housenumber": "62",
+        "addr:street": "Zakopiańska",
+        "amenity": "charging_station",
+        "name": "ChargeEuropa Park Handlowy Zakopianka",
+        "operator": "Charge Polska Sp. z o.o."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9303819,
+          50.0132102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12974211602",
+      "properties": {
+        "@id": "node/12974211602",
+        "addr:housenumber": "62",
+        "addr:street": "Zakopiańska",
+        "amenity": "charging_station",
+        "name": "ChargeEuropa Park Handlowy Zakopianka",
+        "operator": "Charge Polska Sp. z o.o."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9311302,
+          50.0161397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12979275978",
+      "properties": {
+        "@id": "node/12979275978",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "description": "Obydwie ładowarki DC pod tym samym numerem EVSE, co sugeruje możliwość używania tylko jednego kabla na raz.",
+        "description:en": "Both DC chargers are under the same EVSE ref, which suggests only being able to use one at any given time.",
+        "fee": "yes",
+        "opening_hours": "24/7",
+        "operator": "GO+EAuto",
+        "ref:EU:EVSE": "PL*MYE*EGOS10021;PL*MYE*EGOS10161",
+        "ref:EU:EVSE:pool": "PL*MYE*PGOL00010",
+        "socket:chademo": "1",
+        "socket:chademo:frequency": "0",
+        "socket:chademo:output": "50 kW",
+        "socket:type2": "1",
+        "socket:type2:frequency": "50",
+        "socket:type2:output": "22 kW",
+        "socket:type2_combo": "1",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "50 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9121247,
+          50.0574015
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13021404877",
+      "properties": {
+        "@id": "node/13021404877",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "fee": "yes",
+        "opening_hours": "24/7",
+        "operator": "Lidl",
+        "operator:wikidata": "Q151954",
+        "ref:EU:EVSE": "PL*Q55*E01149701;PL*Q55*E01149702;PL*Q55*E01149703",
+        "ref:EU:EVSE:pool": "PL*Q55*P01149701",
+        "socket:type2": "1",
+        "socket:type2:frequency": "50",
+        "socket:type2:output": "22 kW",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:frequency": "0",
+        "socket:type2_combo:output": "60 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9448189,
+          50.0053373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13160005044",
+      "properties": {
+        "@id": "node/13160005044",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "covered": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "MPK Kraków",
+        "socket:type2_cable": "1",
+        "socket:type2_combo": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9324993,
+          50.0309148
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13160005045",
+      "properties": {
+        "@id": "node/13160005045",
+        "access": "private",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "covered": "no",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "MPK Kraków",
+        "socket:type2_cable": "1",
+        "socket:type2_combo": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.932615,
+          50.0309144
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13268644274",
+      "properties": {
+        "@id": "node/13268644274",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Qwello"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9311441,
+          50.0465578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13268657827",
+      "properties": {
+        "@id": "node/13268657827",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity:motorcar": "2",
+        "operator": "Volvo",
+        "socket:type2_combo": "4",
+        "website": "https://m.intercharge.eu/evse/show?evseid=PL*GWIE1621*1*2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9492264,
+          50.0368288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13281391643",
+      "properties": {
+        "@id": "node/13281391643",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0434375,
+          50.0176079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13281391644",
+      "properties": {
+        "@id": "node/13281391644",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0434227,
+          50.0176445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13281391645",
+      "properties": {
+        "@id": "node/13281391645",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0434043,
+          50.017677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13316202005",
+      "properties": {
+        "@id": "node/13316202005",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "construction:man_made": "charge_point",
+        "operator": "Lidl",
+        "operator:wikidata": "Q151954",
+        "socket:type2_cable": "1",
+        "socket:type2_cable:output": "22 kW",
+        "socket:type2_combo": "2",
+        "socket:type2_combo:output": "60 kW"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.007216,
+          50.0880698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13594796829",
+      "properties": {
+        "@id": "node/13594796829",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes",
+        "operator": "Lidl",
+        "operator:wikidata": "Q151954"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9534136,
+          50.0927149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13597655538",
+      "properties": {
+        "@id": "node/13597655538",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "fee": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9848626,
+          50.089384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13597962041",
+      "properties": {
+        "@id": "node/13597962041",
+        "amenity": "charging_station",
+        "bicycle": "no",
+        "capacity": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0003491,
+          50.0393298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13647646737",
+      "properties": {
+        "@id": "node/13647646737",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "2",
+        "current": "32 A",
+        "fee": "yes",
+        "frequency": "50",
+        "manufacturer": "Producent Rozdzielnic Elektrycznych Edward Biel",
+        "opening_hours": "24/7",
+        "operator": "ZTP Kraków",
+        "output": "22 kW",
+        "ref:EU:EVSE": "PL*PYU*EA21850A0;PL*PYU*EB20E25CC",
+        "ref:EU:EVSE:pool": "PL*PYU*P8B255CE2",
+        "socket:type2": "2",
+        "start_date": "2021",
+        "voltage": "400"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8402915,
+          50.0910373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14129471727",
+      "properties": {
+        "@id": "node/14129471727",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "3",
+        "fee": "yes",
+        "operator": "Kaufland Polska Markety",
+        "ref": "PL-3T1",
+        "ref:EU:EVSE": "PL-3T1-E00000607"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9105434,
+          50.0298968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14129489391",
+      "properties": {
+        "@id": "node/14129489391",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Elocity",
+        "operator:wikidata": "Q129964130",
+        "ref": "PL-JMG",
+        "ref:EU:EVSE": "PL-JMG-E11B07948"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8839643,
+          50.0120895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14129489392",
+      "properties": {
+        "@id": "node/14129489392",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Elocity",
+        "operator:wikidata": "Q129964130",
+        "ref": "PL-JMG",
+        "ref:EU:EVSE": "PL-JMG-E9581C21C"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8839822,
+          50.0120857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14129489393",
+      "properties": {
+        "@id": "node/14129489393",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Leroy Merlin",
+        "ref": "PL-BYN",
+        "ref:EU:EVSE": "PL-BYN-ED0C558E3"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8866965,
+          50.0134172
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14129489394",
+      "properties": {
+        "@id": "node/14129489394",
+        "amenity": "charging_station",
+        "fee": "yes",
+        "operator": "Leroy Merlin",
+        "ref": "PL-BYN",
+        "ref:EU:EVSE": "PL-BYN-E772D0A40"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8866302,
+          50.0134198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14159493648",
+      "properties": {
+        "@id": "node/14159493648",
+        "amenity": "charging_station",
+        "socket:typee": "2"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9471103,
+          50.0681166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14392605770",
+      "properties": {
+        "@id": "node/14392605770",
+        "access": "yes",
+        "amenity": "charging_station",
+        "capacity": "8",
+        "operator": "Elocity",
+        "operator:wikidata": "Q129964130"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.9729621,
+          50.0617636
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14399411628",
+      "properties": {
+        "@id": "node/14399411628",
+        "amenity": "charging_station",
+        "covered": "no",
+        "fee": "yes",
+        "motorcar": "yes",
+        "motorcycle": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20.0112544,
+          50.1065712
+        ]
+      }
+    }
+  ]
+}
