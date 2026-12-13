@@ -170,11 +170,21 @@ function renderBars(operators) {
 
 function renderMap(geojson) {
   const map = L.map("map").setView([50.0614, 19.9372], 12);
-  // podkład CARTO (dane OSM) - serwery tile.openstreetmap.org blokują aplikacje uruchamiane lokalnie
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-    maxZoom: 19, subdomains: "abcd",
-    attribution: "© autorzy OpenStreetMap, © CARTO",
-  }).addTo(map);
+  // kilka podkładów do wyboru - gdy któryś serwer blokuje zapytania, można przełączyć na inny
+  const esriUrl = "https://server.arcgisonline.com/ArcGIS/rest/services/{service}/MapServer/tile/{z}/{y}/{x}";
+  const baseLayers = {
+    "Mapa ulic (Esri)": L.tileLayer(esriUrl, {
+      service: "World_Street_Map", maxZoom: 19, attribution: "Podkład © Esri",
+    }),
+    "Zdjęcia satelitarne (Esri)": L.tileLayer(esriUrl, {
+      service: "World_Imagery", maxZoom: 19, attribution: "Podkład © Esri, Maxar, Earthstar Geographics",
+    }),
+    "OpenStreetMap": L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 19, referrerPolicy: "strict-origin-when-cross-origin", attribution: "© autorzy OpenStreetMap",
+    }),
+  };
+  baseLayers["Mapa ulic (Esri)"].addTo(map);
+  L.control.layers(baseLayers).addTo(map);
   const layer = L.geoJSON(geojson, {
     pointToLayer: (feature, latlng) => L.circleMarker(latlng, {
       radius: 6, weight: 2, color: "#ffffff",
